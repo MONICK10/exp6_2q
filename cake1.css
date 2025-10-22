@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: linear-gradient(90deg,rgb(178, 175, 175),rgb(230, 214, 214),rgb(178, 175, 175));
+}
+.header {
+    background-color: #e33939;
+    color:white;
+    text-align: center;
+    padding: 15px 0;
+    width: 100%;
+}
+.cake-section {
+    padding: 20px;
+    width: 100%;
+}
+.cakes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:20px;
+    margin-bottom:30px;
+}
+.card {
+    background: white;
+    border:1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    width: 280px;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+.card:hover {
+    transform: scale(1.05);
+}
+.card.rainbow { background-color: #dab75f; }
+.card.chocolate { background-color: #906455; color:white; }
+.card.velvet { background-color: #d75d5d; color:white; }
+.card.black { background-color: #555357; color:white; }
+.card-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+.card h2 {
+    font-size: 16px;
+    margin-top: 10px;
+}
+@media(max-width:768px){
+    .cakes {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 90%;
+    }
+}
+.order-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.order-form h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.order-container {
+    background: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    max-width:500px;
+    padding:40px;
+    border: 1px solid #ddd;
+    border-radius: 20px;
+}
+label {
+    font-size: 20px;
+    font-weight: 600;
+    display: block;
+    color:#333;
+    margin-top: 10px;
+}
+input {
+    width:100%;
+    padding:8px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+input:focus {
+    outline:none;
+    border-color:#333;
+    box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    transform: scale(1.02);
+}
+button {
+    padding:10px;
+    font-size: 20px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color:#aaa4a4;
+    border-radius: 10px;
+    color:#333;
+    cursor:pointer;
+    transition: background-color 0.3s ease;
+    margin-top: 15px;
+}
+button:hover { background-color: #858487; }
+hr {
+    margin:20px 0;
+    border: 1px solid #ddd;
+    width: 100%;
+}
+h2 { font-size:24px; font-weight:500; }
+h3 { font-size:20px; font-weight: 400; }

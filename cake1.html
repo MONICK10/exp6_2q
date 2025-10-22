@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cake Shop</title>
+    <link rel="stylesheet" href="cake1.css">
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="cake1.js"></script>
+</head>
+<body>
+    <header>
+        <div class="header">
+            <h1>CAKE SHOP</h1>
+        </div>
+    </header>
+    <main>
+        <section class="cake-section">
+            <div class="cakes">
+                <div class="card rainbow">
+                   <img src="rainbow.jpg" alt="rainbow cake" class="cake-img"/>
+                   <h2>Rainbow Cake - Rs.300</h2>
+                </div>
+
+                <div class="card chocolate">
+                    <img src="choco.jpg" alt="chocolate cake" class="cake-img"/>
+                    <h2>Chocolate Cake - Rs.200</h2>
+                </div>
+
+                <div class="card velvet">
+                    <img src="velvet.jpg" alt="red velvet cake" class="cake-img"/>
+                    <h2>Red Velvet Cake - Rs.250</h2>
+                </div>
+
+                <div class="card black">
+                    <img src="black.jpg" alt="black forest cake" class="cake-img"/>
+                    <h2>Black Forest Cake - Rs.350</h2>
+                </div>
+            </div>
+
+            <div class="order-form">
+                <h1>ORDER CAKE</h1>
+                <div class="order-container">
+                    <label>Rainbow Cake (Quantity)</label>
+                    <input type="number" id="rainbow" value="0" min="0"/>
+
+                    <label>Chocolate Cake (Quantity)</label>
+                    <input type="number" id="choco" value="0" min="0"/>
+
+                    <label>Red Velvet Cake (Quantity)</label>
+                    <input type="number" id="velvet" value="0" min="0"/>
+
+                    <label>Black Forest Cake (Quantity)</label>
+                    <input type="number" id="black" value="0" min="0"/>
+
+                    <button id="order-btn" class="order-btn">Place Order</button>
+                    <hr/>
+                    <h2>Purchase Order Bill !!!</h2>
+                    <h3>Total Price : Rs.<span id="total-amount">0</span></h3>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
